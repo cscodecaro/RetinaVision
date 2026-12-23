@@ -1,0 +1,109 @@
+{
+  "accuracy": 0.782,
+  "macro_f1": 0.7669795375644133,
+  "test_loss": 0.7877171706791298,
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.7935748497521706,
+  "confusion_matrix": [
+    [
+      236,
+      12,
+      0,
+      2
+    ],
+    [
+      47,
+      195,
+      0,
+      8
+    ],
+    [
+      68,
+      14,
+      108,
+      60
+    ],
+    [
+      0,
+      5,
+      2,
+      243
+    ]
+  ],
+  "classification_report": {
+    "CNV": {
+      "precision": 0.6723646723646723,
+      "recall": 0.944,
+      "f1-score": 0.7853577371048253,
+      "support": 250.0
+    },
+    "DME": {
+      "precision": 0.8628318584070797,
+      "recall": 0.78,
+      "f1-score": 0.819327731092437,
+      "support": 250.0
+    },
+    "Drusen": {
+      "precision": 0.9818181818181818,
+      "recall": 0.432,
+      "f1-score": 0.6,
+      "support": 250.0
+    },
+    "Normal": {
+      "precision": 0.7763578274760383,
+      "recall": 0.972,
+      "f1-score": 0.8632326820603907,
+      "support": 250.0
+    },
+    "accuracy": 0.782,
+    "macro avg": {
+      "precision": 0.823343135016493,
+      "recall": 0.782,
+      "f1-score": 0.7669795375644133,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 0.823343135016493,
+      "recall": 0.782,
+      "f1-score": 0.7669795375644133,
+      "support": 1000.0
+    }
+  },
+  "model": "dinov2",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "dataset": "OCTMNIST 64x64",
+  "dataset_md5": "e229e9440236b774d9f0dfef9d07bdaf",
+  "split_signature": "ebd1d32e1118e1cc25eb41bd3a70bd47dc18c5dc3afa435a5095a7fa60d51e98",
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda",
+  "split_sizes": {
+    "train": 3000,
+    "val": 600,
+    "test": 1000
+  },
+  "class_counts": {
+    "train": {
+      "CNV": 1031,
+      "DME": 314,
+      "Drusen": 239,
+      "Normal": 1416
+    },
+    "val": {
+      "CNV": 206,
+      "DME": 63,
+      "Drusen": 48,
+      "Normal": 283
+    },
+    "test": {
+      "CNV": 250,
+      "DME": 250,
+      "Drusen": 250,
+      "Normal": 250
+    }
+  },
+  "pretrained_encoder": "facebook/dinov2-small",
+  "adaptation": "Frozen encoder; trained linear head only"
+}

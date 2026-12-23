@@ -1,0 +1,107 @@
+{
+  "accuracy": 0.54,
+  "macro_f1": 0.5221914439881132,
+  "test_loss": 1.1933938499034802,
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.5332302047998202,
+  "confusion_matrix": [
+    [
+      190,
+      33,
+      19,
+      8
+    ],
+    [
+      74,
+      88,
+      50,
+      38
+    ],
+    [
+      48,
+      32,
+      79,
+      91
+    ],
+    [
+      9,
+      7,
+      51,
+      183
+    ]
+  ],
+  "classification_report": {
+    "CNV": {
+      "precision": 0.5919003115264797,
+      "recall": 0.76,
+      "f1-score": 0.6654991243432574,
+      "support": 250.0
+    },
+    "DME": {
+      "precision": 0.55,
+      "recall": 0.352,
+      "f1-score": 0.4292682926829268,
+      "support": 250.0
+    },
+    "Drusen": {
+      "precision": 0.3969849246231156,
+      "recall": 0.316,
+      "f1-score": 0.3518930957683742,
+      "support": 250.0
+    },
+    "Normal": {
+      "precision": 0.571875,
+      "recall": 0.732,
+      "f1-score": 0.6421052631578947,
+      "support": 250.0
+    },
+    "accuracy": 0.54,
+    "macro avg": {
+      "precision": 0.5276900590373989,
+      "recall": 0.54,
+      "f1-score": 0.5221914439881132,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 0.5276900590373989,
+      "recall": 0.54,
+      "f1-score": 0.5221914439881133,
+      "support": 1000.0
+    }
+  },
+  "model": "cnn",
+  "seed": 42,
+  "epochs": 6,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "dataset": "OCTMNIST 64x64",
+  "dataset_md5": "e229e9440236b774d9f0dfef9d07bdaf",
+  "split_signature": "ebd1d32e1118e1cc25eb41bd3a70bd47dc18c5dc3afa435a5095a7fa60d51e98",
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda",
+  "split_sizes": {
+    "train": 3000,
+    "val": 600,
+    "test": 1000
+  },
+  "class_counts": {
+    "train": {
+      "CNV": 1031,
+      "DME": 314,
+      "Drusen": 239,
+      "Normal": 1416
+    },
+    "val": {
+      "CNV": 206,
+      "DME": 63,
+      "Drusen": 48,
+      "Normal": 283
+    },
+    "test": {
+      "CNV": 250,
+      "DME": 250,
+      "Drusen": 250,
+      "Normal": 250
+    }
+  }
+}
